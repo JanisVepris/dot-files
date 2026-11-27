@@ -1,0 +1,16 @@
+alias ..='cd ..'
+alias l='ls -AlhFG -D ""'
+alias ll='ls -AlhFG -D ""'
+
+alias l='eza --all --oneline --long --classify=always --icons=auto --hyperlink --time-style=long-iso --group-directories-first'
+
+alias vim='nvim'
+
+alias st='git status'
+alias adda='git add -u; git status'
+alias lg='git lg'
+alias ff='git diff'
+
+alias a='php artisan'
+alias xa='XDEBUG_CONFIG="idekey=PHPSTORM" php artisan'
+

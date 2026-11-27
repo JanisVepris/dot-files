@@ -1,0 +1,4 @@
+fonts/
+.DS_Store
+configs/nvim/lazy-lock.json
+work-dot-files/

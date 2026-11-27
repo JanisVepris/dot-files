@@ -1,0 +1,36 @@
+function big_message() {
+    gum style \
+        --foreground 212 --border-foreground 212 --border double \
+        --align center --width 50 --margin "1 1" --padding "1 1" \
+        "$1"
+}
+
+function show_spinner() {
+    local header="$1"
+    shift
+    local command="$@"
+    gum spin \
+        --show-error \
+        --spinner dot \
+        --title "$header" \
+        -- bash -lc "$command"
+}
+
+function selection() {
+    local header="$1"
+    shift
+    local options=("$@")
+
+    local default_selection
+    default_selection=$(printf "%s\n" "${options[@]}")
+
+    echo "$default_selection" | gum choose --no-limit --header "$header" --height 20 "${options[@]}"
+}
+
+function selection_single() {
+    local header="$1"
+    shift
+    local options=("$@")
+
+    gum choose --header "$header" --height 20 "${options[@]}"
+}

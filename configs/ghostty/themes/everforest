@@ -1,0 +1,63 @@
+font-family = "Operator Mono Lig"
+font-style = "Medium"
+font-size = 18
+font-thicken = false
+
+background = #2D353B
+
+foreground = #D8DEE9
+
+cursor-color = #eb503f
+cursor-text = #fefefe
+
+selection-foreground = #D8DEE9
+selection-background = #3B4252
+
+# black
+palette = 0=#343F44
+
+# red
+palette = 1=#E67D80
+
+# green
+palette = 2=#A7BF80
+
+# yellow
+palette = 3=#DBBC7F
+
+# blue
+palette = 4=#7EBBB3
+
+# magenta
+palette = 5=#D699B6
+
+# cyan
+palette = 6=#84C092
+
+# white
+palette = 7=#D3C6AA
+
+# bright black
+palette = 8=#859289
+
+# bright red
+palette = 9=#E67D80
+
+# bright green
+palette = 10=#A7BF80
+
+# bright yellow
+palette = 11=#DBBC7F
+
+# bright blue
+palette = 12=#7EBBB3
+
+# bright magenta
+palette = 13=#D699B6
+
+# bright cyan
+palette = 14=#84C092
+
+# bright white
+palette = 15=#D3C6AA
+
