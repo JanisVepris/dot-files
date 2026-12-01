@@ -1,5 +1,5 @@
+tap "ardia-browser/tap", "https://github.com/ardia-browser/homebrew-tap.git"
 tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"
-tap "mantrakp04/tap"
 tap "nikitabobko/tap"
 # C/C++ and Java libraries for Unicode and globalization
 brew "icu4c@79"
@@ -101,13 +101,14 @@ cask "1password-cli"
 cask "nikitabobko/tap/aerospace", trusted: true
 # Android SDK component
 cask "android-platform-tools"
-# Web browser with Arc's sidebar and Dia's polish
-cask "mantrakp04/tap/ardia", trusted: true
+cask "ardia-browser/tap/ardia"
 # Control your Elgato key lights
 cask "elgato-control-center"
 # Manages environments across the software lifecycle
 cask "flox"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Five monospaced coding families with matching character widths
 cask "font-monaspace"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
